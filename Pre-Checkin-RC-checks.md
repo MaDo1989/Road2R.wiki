@@ -1,4 +1,15 @@
-Welcome
+# Introduction
 
-wiki/Pre-Checkin-RC-checks
-[aa](wiki/Pre-Checkin-RC-checks)
+Run these checks on your local version, before merging to RC.
+
+# Creation of new ride
+1. ניהול ההסעות שלי 
+2.   חדש
+3.    שם החולה:   בדיקה בדיקה
+4.   מלווים
+5.   שעת הסעה
+6.  תאריך הסעה  
+
+
+Now go back to ניהול ההסעות שלי   and verify you see the ride.
+
