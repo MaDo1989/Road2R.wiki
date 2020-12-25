@@ -10,6 +10,12 @@ Run these checks on your local version, before merging to RC.
 5.   שעת הסעה
 6.  תאריך הסעה  
 
-
 Now go back to ניהול ההסעות שלי   and verify you see the ride.
 
+# Edit Ride - assign driver
+1. ניהול ההסעות שלי 
+2. מצא נסיעה עתידית ולחץ  "עריכה
+3. נהג בנסיעה
+4. Save
+
+Now go back to ניהול ההסעות שלי   and verify you see the updated ride.
