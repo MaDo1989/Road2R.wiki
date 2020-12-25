@@ -2,5 +2,5 @@
 
 ### Testing
 
-* Pre-checkin RC checks
+* [Pre-checkin RC checks](Pre-checkin RC checks)
 
