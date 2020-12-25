@@ -2,6 +2,7 @@
 
 ### Testing
 
-* [Pre-Checkin-RC-checks](wiki/****Pre Checkin RC checks)
+* [[Pre checkin to RC|Pre-Checkin-RC-checks]]
+
 
 
