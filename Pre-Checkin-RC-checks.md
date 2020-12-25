@@ -19,3 +19,6 @@ Now go back to ניהול ההסעות שלי   and verify you see the ride.
 4. Save
 
 Now go back to ניהול ההסעות שלי   and verify you see the updated ride.
+
+# Login Page
+1. Confirm date-of-lase-update is correct.
