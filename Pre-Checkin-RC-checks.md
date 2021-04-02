@@ -20,11 +20,11 @@ Now go back to ניהול ההסעות שלי   and verify you see the ride.
 
 Now go back to ניהול ההסעות שלי   and verify you see the updated ride.
 
-# check weeklyRides page
+# Check weeklyRides page
 1. בדיקה שהדף נטען ועובד באופן כללי
 2. הרשמה להסעה
 
-# check cellular app 
+# Check cellular app 
 1. בדיקה שהדף נטען ועובד באופן כללי
 2. הרשמה להסעה
 
