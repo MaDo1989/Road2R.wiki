@@ -1,6 +1,6 @@
 # Introduction
 
-Run these checks on your local version, before merging to RC.
+Run these checks on your local version, before merging to RC or RCT.
 
 # Creation of new ride
 1. ניהול ההסעות שלי 
@@ -19,6 +19,14 @@ Now go back to ניהול ההסעות שלי   and verify you see the ride.
 4. Save
 
 Now go back to ניהול ההסעות שלי   and verify you see the updated ride.
+
+# check weeklyRides page
+1. בדיקה שהדף נטען ועובד באופן כללי
+2. הרשמה להסעה
+
+# check cellular app 
+1. בדיקה שהדף נטען ועובד באופן כללי
+2. הרשמה להסעה
 
 # Login Page
 1. Confirm date-of-lase-update is correct.
