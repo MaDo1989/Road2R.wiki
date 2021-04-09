@@ -21,12 +21,13 @@ Now go back to ניהול ההסעות שלי   and verify you see the ride.
 Now go back to ניהול ההסעות שלי   and verify you see the updated ride.
 
 # Check weeklyRides page
-1. בדיקה שהדף נטען ועובד באופן כללי
-2. הרשמה להסעה
+1. weeklyRides.html  פתח באופן ישיר
+2. בדיקה שהדף נטען ועובד באופן כללי
+3. הרשמה להסעה
 
 # Check cellular app 
 1. בדיקה שהדף נטען ועובד באופן כללי
 2. הרשמה להסעה
 
 # Login Page
-1. Confirm date-of-lase-update is correct.
+1. Confirm date-of-last-update is correct.
