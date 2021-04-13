@@ -25,7 +25,7 @@ Now go back to ניהול ההסעות שלי   and verify you see the updated r
 2. בדיקה שהדף נטען ועובד באופן כללי
 3. הרשמה להסעה
 
-# Check cellular app 
+# Check cellular app - CAN CHECK ONLY AFTER DEPLOY
 1. בדיקה שהדף נטען ועובד באופן כללי
 2. הרשמה להסעה
 
