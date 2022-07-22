@@ -25,9 +25,9 @@ Now go back to ניהול ההסעות שלי   and verify you see the updated r
 2. בדיקה שהדף נטען ועובד באופן כללי
 3. הרשמה להסעה
 
-# Check cellular app - CAN CHECK ONLY AFTER DEPLOY
-1. בדיקה שהדף נטען ועובד באופן כללי
-2. הרשמה להסעה
+# Check WPA - Volunteers App
+1. App is up and running
+2. Register to a ride and see the change in coordinator app
 
 # Login Page
 1. Confirm date-of-last-update is correct.
