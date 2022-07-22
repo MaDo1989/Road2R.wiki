@@ -12,11 +12,10 @@ Run these checks on your local version, before merging to RC or RCT.
 
 Now go back to ניהול ההסעות שלי   and verify you see the ride.
 
-# Edit Ride - assign driver
-1. ניהול ההסעות שלי 
-2. מצא נסיעה עתידית ולחץ  "עריכה
-3. נהג בנסיעה
-4. Save
+# Edit Ride - assign/remove/edit driver
+1. דרך ניהול ההסעות שלי 
+2. דרך טופס הסעה
+
 
 Now go back to ניהול ההסעות שלי   and verify you see the updated ride.
 
