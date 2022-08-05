@@ -24,7 +24,7 @@ Now go back to ניהול ההסעות שלי   and verify you see the updated r
 2. בדיקה שהדף נטען ועובד באופן כללי
 3. הרשמה להסעה
 
-# Check WPA - Volunteers App
+# Check PWA - Volunteers App
 1. App is up and running
 2. Register to a ride and see the change in coordinator app
 
